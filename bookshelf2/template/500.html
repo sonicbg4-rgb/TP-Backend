@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<div style="text-align: center; padding: 50px;">
+    <h1 style="font-size: 72px; color: #dc3545; margin-bottom: 0;">500</h1>
+    <h2>Oups ! Une erreur interne s'est produite.</h2>
+    <p style="color: #666; margin-bottom: 30px;">
+        Le serveur a rencontré un problème inattendu. Nos meilleurs otakus sont sur le coup !
+    </p>
+    <div style="background: #f8f9fa; border: 1px dashed #ccc; padding: 15px; display: inline-block; border-radius: 5px;">
+        <code>Erreur : Internal Server Error</code>
+    </div>
+    <br><br>
+    <a href="{{ url_for('list_books') }}" class="btn" style="background: #1a1a1a; color: white;">Retourner à la collection</a>
+</div>
+{% endblock %}
